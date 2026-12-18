@@ -152,6 +152,7 @@ with st.sidebar:
     modelo_selecionado = st.selectbox(
         "Modelo (OpenRouter)",
         options=[
+            "openrouter/free",
             os.getenv("OPENROUTER_MODEL", "google/gemini-2.5-flash"),
             "openai/gpt-4o-mini",
             "anthropic/claude-3.5-haiku",
@@ -204,7 +205,7 @@ if prompt_usuario := st.chat_input("Ex: Vi um pássaro preto com topete vermelho
         mensagens_api.append({"role": m["role"], "content": m["content"]})
 
     client = OpenAI(
-        base_url="https://openrouter.ai",
+        base_url="https://openrouter.ai/api/v1",
         api_key=api_key_input,
     )
 
