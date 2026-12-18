@@ -1,0 +1,29 @@
+{
+  "pares_confundiveis": [
+    {
+      "par": ["Seriema (Cariama cristata)", "Ema (Rhea americana)"],
+      "pergunta_chave": "A ave tem pernas e bico vermelhos com um topete na testa, ou é gigante (acima de 1,30m) com pescoço longo cinza e sem topete?",
+      "diferenca_diagnostica": "A Seriema mede cerca de 90 cm, voa curtas distâncias e tem pernas vermelhas. A Ema passa de 1,30 m, não voa e lembra um avestruz sul-americano."
+    },
+    {
+      "par": ["Arara-canindé (Ara ararauna)", "Arara-azul-grande (Anodorhynchus hyacinthinus)"],
+      "pergunta_chave": "A barriga da ave é amarelo-ouro ou o corpo inteiro é azul-cobalto?",
+      "diferenca_diagnostica": "A Arara-canindé tem peito/ventre amarelo e face branca riscada de preto. A Arara-azul-grande é toda azul com pele amarela apenas ao redor dos olhos e na base do bico."
+    },
+    {
+      "par": ["Soldadinho (Antilophia galeata)", "Uirapuru-laranja (Pipra fasciicauda)"],
+      "pergunta_chave": "A ave tem um topete vermelho alongado que cai sobre o bico e costas vermelhas, ou a cabeça inteira é laranja-fogo sem topete?",
+      "diferenca_diagnostica": "O macho do Soldadinho tem topete e manto vermelho-escarlate contrastando com o corpo preto. O Uirapuru-laranja tem cabeça e peito laranja/amarelo e é bem menor (11 cm)."
+    },
+    {
+      "par": ["Gralha-do-campo (Cyanocorax cristatellus)", "Gralha-cancã (Cyanocorax cyanopogon)"],
+      "pergunta_chave": "A nuca da ave é toda preta ou possui uma mancha branca destacada atrás da cabeça?",
+      "diferenca_diagnostica": "A Gralha-do-campo tem cabeça e nuca totalmente pretas com topete frontal; a Gralha-cancã apresenta nuca branca e detalhes azuis na face."
+    },
+    {
+      "par": ["Galito (Alectrurus tricolor)", "Tesourinha (Tyrannus savana)"],
+      "pergunta_chave": "A cauda é curta e vertical como uma bandeirinha preta ou muito longa e aberta em dois fios?",
+      "diferenca_diagnostica": "O Galito vive estritamente no capim baixo de campos preservados e tem cauda vertical curta; a Tesourinha pousa em fios e cercas com cauda bifurcada longuíssima."
+    }
+  ]
+}

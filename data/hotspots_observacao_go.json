@@ -1,0 +1,60 @@
+{
+  "estado": "Goiás",
+  "bioma_predominante": "Cerrado",
+  "hotspots": [
+    {
+      "id": "HS01",
+      "nome": "Parque Nacional da Chapada dos Veadeiros",
+      "municipios": ["Alto Paraíso de Goiás", "Cavalcante", "São Jorge"],
+      "fitofisionomias": ["Campo rupestre", "Campo limpo", "Vereda", "Mata de galeria", "Rios encachoeirados"],
+      "especies_destaque": ["Pato-mergulhão", "Patativa-tropeira", "Soldadinho", "Seriema", "Bico-de-veludo", "Gralha-do-campo"],
+      "melhores_horarios": ["06:00 - 09:30", "16:00 - 18:00"],
+      "acesso_e_regras": "Entrada controlada pelo ICMBio; trilhas sinalizadas; obrigatório contratar guia credenciado em áreas específicas de monitoramento do Pato-mergulhão."
+    },
+    {
+      "id": "HS02",
+      "nome": "Parque Nacional das Emas",
+      "municipios": ["Mineiros", "Chapadão do Céu"],
+      "fitofisionomias": ["Campo limpo", "Campo sujo", "Cerrado sentido restrito", "Vereda"],
+      "especies_destaque": ["Ema", "Seriema", "Galito", "Pica-pau-do-campo", "Noivinha-de-rabo-preto", "Arara-canindé"],
+      "melhores_horarios": ["05:45 - 09:00", "16:30 - 18:30"],
+      "acesso_e_regras": "Visitações em safári fotográfico ou trilhas autorizadas; excelente visibilidade para aves campestres de grande porte."
+    },
+    {
+      "id": "HS03",
+      "nome": "Parques Urbanos de Goiânia (Parque Areião, Jardim Botânico e Parque Flamboyant)",
+      "municipios": ["Goiânia"],
+      "fitofisionomias": ["Mata de galeria urbana", "Lagos artificiais", "Áreas ajardinadas"],
+      "especies_destaque": ["Arara-canindé", "Soldadinho", "Tucanuçu", "Curicaca", "Suiriri-cavaleiro", "Gavião-carijó"],
+      "melhores_horarios": ["06:15 - 08:30", "17:00 - 18:15"],
+      "acesso_e_regras": "Acesso público gratuito; ideal para iniciantes no birdwatching urbano sem deslocamento interurbano."
+    },
+    {
+      "id": "HS04",
+      "nome": "Serra dos Pireneus e Entorno de Pirenópolis",
+      "municipios": ["Pirenópolis", "Cocalzinho de Goiás", "Corumbá de Goiás"],
+      "fitofisionomias": ["Cerrado rupestre", "Cerradão", "Mata de galeria"],
+      "especies_destaque": ["Gralha-do-campo", "Soldadinho", "Pica-pau-rei", "Tucanuçu", "Bico-de-veludo"],
+      "melhores_horarios": ["06:00 - 09:30", "16:00 - 18:00"],
+      "acesso_e_regras": "Inclui o Parque Estadual dos Pireneus e RPPNs privadas (como Santuário de Vida Silvestre Vagafogo)."
+    },
+    {
+      "id": "HS05",
+      "nome": "Planície do Vale do Araguaia (Aruanã a São Miguel do Araguaia)",
+      "municipios": ["Aruanã", "Britânia", "Nova Crixás", "São Miguel do Araguaia"],
+      "fitofisionomias": ["Várzea", "Lagos marginais", "Mata ciliar", "Cerradão"],
+      "especies_destaque": ["Jaburu", "Arara-azul-grande", "Arara-canindé", "Curicaca", "Uirapuru-laranja"],
+      "melhores_horarios": ["05:30 - 08:30", "16:30 - 18:30"],
+      "acesso_e_regras": "Observação embarcada nos rios Araguaia/Vermelho e margens de lagoas; alta diversidade de aves aquáticas e psitacídeos."
+    },
+    {
+      "id": "HS06",
+      "nome": "Floresta Nacional (FLONA) de Silvânia",
+      "municipios": ["Silvânia"],
+      "fitofisionomias": ["Cerradão", "Mata de galeria", "Cerrado sentido restrito"],
+      "especies_destaque": ["Soldadinho", "Pica-pau-rei", "Bico-de-veludo", "Tucanuçu"],
+      "melhores_horarios": ["06:00 - 09:30"],
+      "acesso_e_regras": "Unidade de Conservação Federal próxima a Goiânia/Anápolis; agendamento prévio recomendado para grupos."
+    }
+  ]
+}

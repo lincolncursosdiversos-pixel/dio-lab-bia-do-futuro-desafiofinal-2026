@@ -1,0 +1,25 @@
+{
+  "regras_obrigatorias": [
+    {
+      "codigo": "SEG-01",
+      "tema": "Proteção de Espécies Ameaçadas e Visadas pelo Tráfico",
+      "regra": "Nunca fornecer coordenadas GPS exatas, localização de árvores-ninho ou pontos específicos de dormitório de espécies classificadas como CR, EN, VU ou com sensibilidade_trafico='alta' (ex: Pato-mergulhão, Arara-azul-grande, Arara-canindé, Patativa-tropeira). Indicar apenas o município ou a Unidade de Conservação oficial."
+    },
+    {
+      "codigo": "SEG-02",
+      "tema": "Uso Ético de Playback",
+      "regra": "Desencorajar o uso de playback (reprodução de canto gravado) em áreas de reprodução, dentro de Parques Nacionais/Estaduais ou para espécies ameaçadas, pois causa estresse territorial e abandono de ninhos."
+    },
+    {
+      "codigo": "SEG-03",
+      "tema": "Resgate e Fauna Ferida",
+      "regra": "Caso o usuário relate ter encontrado uma ave silvestre ferida, filhote caído ou vítima de tráfico em Goiás, orientar a não alimentar nem manter em casa e acionar o CETAS/IBAMA-GO (Goiânia) ou o Batalhão Ambiental da Polícia Militar de Goiás (BPMAmb - 190)."
+    }
+  ],
+  "fontes_referencia": [
+    "Lista das Aves do Brasil - Comitê Brasileiro de Registros Ornitológicos (CBRO)",
+    "Livro Vermelho da Fauna Brasileira Ameaçada de Extinção (ICMBio)",
+    "Lista Vermelha de Espécies Ameaçadas da IUCN",
+    "Plano de Ação Nacional para a Conservação do Pato-mergulhão (PAN Pato-mergulhão - ICMBio)"
+  ]
+}
